@@ -74,19 +74,26 @@ st.markdown("""
         background: rgba(10, 23, 51, 0.88);
         border: 1px solid rgba(56, 189, 248, 0.18);
         border-radius: 12px;
-        padding: 14px 16px;
+        padding: 14px 12px;
+        min-height: 112px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;    
     }
     .kpi-label {
-        font-size: 0.7rem;
+        font-size: 0.66rem;
         font-weight: 600;
         text-transform: uppercase;
-        letter-spacing: 0.05em;
+        letter-spacing: 0.03em;
         color: #94A3B8;
-        margin-bottom: 5px;
+        margin-bottom: 4px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
     .kpi-value {
         font-family: 'Poppins', sans-serif;
-        font-size: 1.32rem;
+        font-size: 1.12rem;
         font-weight: 700;
         color: #FFFFFF;
         white-space: nowrap;
